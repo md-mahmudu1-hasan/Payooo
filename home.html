@@ -67,8 +67,8 @@
                     <p>Pay Bill</p>
                 </div>
 
-                <!-- Transactions -->
-                 <div id="transactions" class="box flex items-center justify-center flex-col [&>*]:p-1 border-2 border-gray-300 rounded-2xl">
+                <!-- Transaction -->
+                 <div id="transaction" class="box flex items-center justify-center flex-col [&>*]:p-1 border-2 border-gray-300 rounded-2xl">
                     <img src="dom-related-project/assets/wallet1.png" alt="">
                     <p>Transactions</p>
                 </div>
@@ -83,7 +83,7 @@
 
             <!-- select -->
             <form action="#" class="bg-white p-5 block rounded-2xl [&>input]:bg-[#F4F4F4] [&>input]:text-gray-500 [&>label]:font-semibold [&>label]:text-black [&>*]:mb-2 [&>input]:p-4">
-                <select class="select w-full bg-[#F4F4F4] text-gray-500 ">
+                <select title="select Bank" class="select w-full bg-[#F4F4F4] text-gray-500 ">
                       <option disabled selected>Select a Bank</option>
                       <option>Sonali Bank</option>
                       <option>Rupali Bank</option>
@@ -144,6 +144,18 @@
                       <button id="baton3" type="submit" class="btn btn-primary w-full rounded-2xl bg-blue-600 mt-5">Send Now</button>
             </form>            
         </div>
+
+        <!-- transactions -->
+        <div id="transactionslide" class="transactionslide hidden">
+            <div class="top flex justify-between items-center">
+                <h1 class="p-5 font-bold text-black">Transactions</h1>
+                <h1 class="font-semibold text-sm">View All</h1>        
+            </div>
+
+            <!-- history -->
+            <div id="bottom"class="bg-white rounded-2xl p-3">
+                   <!-- box.. -->                         
+            </div>
         </footer>
     </div>
     <script src="home.js"></script>
