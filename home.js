@@ -245,3 +245,5 @@ function transaction() {
   });
 }
 transaction();
+
+// default slide
